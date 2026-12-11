@@ -1,10 +1,6 @@
-*{box-sizing:border-box}body{margin:0;font:17px/1.5 Barlow,system-ui,sans-serif;background:#eef2f4;color:#152a36}
-nav,main,footer{max-width:960px;margin:auto;padding:18px}nav{display:flex;justify-content:space-between}a{color:inherit;margin-right:10px}
-h1{font:700 clamp(40px,8vw,76px)/1 "Barlow Condensed",Impact,sans-serif;max-width:12em}
-h2{font-family:"Barlow Condensed",sans-serif;font-size:32px;margin-top:48px}
-.grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(210px,1fr))}
-.box{background:#fff;border:1px solid #cbd6dc;border-radius:8px;padding:18px}
-input,select,button,.btn{font:inherit;padding:9px 12px;border:1px solid #8ba0ac;border-radius:6px;max-width:100%}
-button,.btn{background:#ffcc1f;border-color:#152a36;font-weight:600;cursor:pointer;text-decoration:none;display:inline-block}
-.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:10px 0}
-body:has(.widget) nav,body:has(.widget) footer{display:none}
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: var(--font-inter), sans-serif;
+  --font-heading: var(--font-space-grotesk), sans-serif;
+}
