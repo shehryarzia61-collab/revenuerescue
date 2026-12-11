@@ -1,7 +1,32 @@
+import type { Metadata } from "next";
+import { Inter, Space_Grotesk } from "next/font/google";
 import "./globals.css";
-export const metadata = { title: "RevenueRescue AI", description: "Lead follow-up for US home-service businesses" };
-export default function Layout({ children }: { children: React.ReactNode }) {
-  return (<html lang="en-US"><head><link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;600&family=Barlow+Condensed:wght@700&display=swap" rel="stylesheet" /></head>
-    <body><nav><a href="/"><b>RevenueRescue</b></a><span><a href="/dashboard">Dashboard</a> <a href="/inbox">Inbox</a> <a href="/settings">Settings</a> <a href="/login">Log in</a></span></nav>
-    <main>{children}</main><footer><a href="/legal">Privacy and terms</a></footer></body></html>);
+
+const inter = Inter({
+  subsets: ["latin"],
+  variable: "--font-inter",
+});
+
+const spaceGrotesk = Space_Grotesk({
+  subsets: ["latin"],
+  variable: "--font-space-grotesk",
+});
+
+export const metadata: Metadata = {
+  title: "RevenueRescue",
+  description: "Track inbound calls, follow-ups, bookings, and closed revenue.",
+};
+
+export default function RootLayout({
+  children,
+}: Readonly<{
+  children: React.ReactNode;
+}>) {
+  return (
+    <html lang="en" className={`${inter.variable} ${spaceGrotesk.variable}`}>
+      <body className="font-sans antialiased bg-[#f8fafc] text-slate-900">
+        {children}
+      </body>
+    </html>
+  );
 }
