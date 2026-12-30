@@ -1,4 +1,6 @@
 # RevenueRescue setup
+Live demo: https://revenuerescue-ai-seven.vercel.app
+Related work: https://github.com/shehryarzia61-collab/finance-agent-benchmark
 1. Supabase: create a NEW project. SQL Editor: paste supabase.sql and Run.
 2. Copy .env.example to .env.local and fill it in (Supabase API keys; Polar sandbox token, 3 product IDs).
 3. In this folder: `npm install` then `npm run dev`. Open http://localhost:3000
