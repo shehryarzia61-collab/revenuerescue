@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useEffect, useState } from "react";
-import { db } from "@/lib/supabase";
+import { db } from "../../lib/supabase";
 
 type LeadStatus = "New" | "Missed call" | "Contacted" | "Booked" | "Won" | "Lost";
 
