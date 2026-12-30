@@ -9,4 +9,14 @@
 
   h1, h2, h3, h4, h5, h6 {
     font-family: var(--font-space-grotesk), sans-serif;
-  } 
+  }
+}
+```[cite: 2]
+
+Then:
+1. Click the green **Commit changes...** button at the top right (and **Commit changes** again in the popup)[cite: 2].
+2. Open Step 2 (`page.tsx`) right from the left sidebar by clicking **`page.tsx`** under `app`, or go straight to:
+```text
+https://github.com/shehryarzia61-collab/revenuerescue/edit/main/app/page.tsx
+```[cite: 2]
+3. Press `Ctrl + A`, paste the new `page.tsx` code from earlier, and click **Commit changes** twice.
