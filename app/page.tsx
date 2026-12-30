@@ -40,6 +40,33 @@ const plans = [
   },
 ];
 
+const faqs = [
+  {
+    q: "Can I cancel?",
+    a: "Yes, at any time from Manage billing.",
+  },
+  {
+    q: "Does it answer calls?",
+    a: "No. You record missed calls and follow up from your dashboard.",
+  },
+  {
+    q: "Do I need a credit card to start?",
+    a: "No. You can start free with 10 leads and only upgrade when you are ready.",
+  },
+  {
+    q: "What businesses is this built for?",
+    a: "Home-service businesses like plumbers, electricians, HVAC crews, cleaners, and roofers who lose jobs to missed calls or forgotten follow-ups.",
+  },
+  {
+    q: "Can my team use it together?",
+    a: "Yes. Starter includes 1 seat, Growth includes up to 3 team seats, and Pro includes unlimited team seats.",
+  },
+  {
+    q: "Can I upgrade or switch plans later?",
+    a: "Yes, you can change your plan anytime directly from Manage billing as your business grows.",
+  },
+];
+
 export default function Home() {
   return (
     <div className="min-h-screen bg-slate-50 text-slate-900">
@@ -190,18 +217,15 @@ export default function Home() {
         <div className="mx-auto max-w-3xl px-6">
           <h2 className="text-center text-2xl font-bold">Questions</h2>
           <div className="mt-8 space-y-6">
-            <div className="rounded-xl border border-slate-200 p-5">
-              <h3 className="font-bold">Can I cancel?</h3>
-              <p className="mt-1 text-slate-600">
-                Yes, at any time from Manage billing.
-              </p>
-            </div>
-            <div className="rounded-xl border border-slate-200 p-5">
-              <h3 className="font-bold">Does it answer calls?</h3>
-              <p className="mt-1 text-slate-600">
-                No. You record missed calls and follow up from your dashboard.
-              </p>
-            </div>
+            {faqs.map((item) => (
+              <div
+                key={item.q}
+                className="rounded-xl border border-slate-200 p-5"
+              >
+                <h3 className="font-bold">{item.q}</h3>
+                <p className="mt-1 text-slate-600">{item.a}</p>
+              </div>
+            ))}
           </div>
         </div>
       </section>
